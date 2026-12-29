@@ -2,50 +2,50 @@
   "IE00BF4RFH31": {
     "ticker": "IUSN.DE",
     "naam": "iShares MSCI World Small Cap",
-    "koers": 9.343,
-    "datum": "2026-12-28"
+    "koers": 9.378,
+    "datum": "2026-12-29"
   },
   "IE00BKM4GZ66": {
     "ticker": "EMIM.AS",
     "naam": "iShares Core MSCI EM IMI",
-    "koers": 44.02,
-    "datum": "2026-12-28"
+    "koers": 44.62,
+    "datum": "2026-12-29"
   },
   "IE00BSPLC298": {
     "ticker": "ZPRX.DE",
     "naam": "SPDR MSCI Europe Small Cap Value",
-    "koers": 72.86,
-    "datum": "2026-12-28"
+    "koers": 73.29,
+    "datum": "2026-12-29"
   },
   "IE00BSPLC413": {
     "ticker": "ZPRV.DE",
     "naam": "SPDR MSCI USA Small Cap Value",
-    "koers": 83.69,
-    "datum": "2026-12-28"
+    "koers": 84.06,
+    "datum": "2026-12-29"
   },
   "IE00B48X4842": {
     "ticker": "SPYX.DE",
     "naam": "SPDR MSCI EM Small Cap",
-    "koers": 127.42,
-    "datum": "2026-12-28"
+    "koers": 129.04,
+    "datum": "2026-12-29"
   },
   "IE00BL25JP72": {
     "ticker": "XDEM.DE",
     "naam": "Xtrackers MSCI World Momentum",
-    "koers": 79.59,
-    "datum": "2026-12-28"
+    "koers": 80.11,
+    "datum": "2026-12-29"
   },
   "IE00BL25JM42": {
     "ticker": "XDEV.DE",
     "naam": "Xtrackers MSCI World Value",
-    "koers": 72.77,
-    "datum": "2026-12-28"
+    "koers": 73.25,
+    "datum": "2026-12-29"
   },
-  "_bijgewerkt_op": "2026-12-28T14:40:51.357439+00:00",
+  "_bijgewerkt_op": "2026-12-29T13:48:04.782645+00:00",
   "IE00B4L5Y983": {
     "ticker": "IWDA.AS",
     "naam": "iShares Core MSCI World (referentie)",
-    "koers": 132.29,
-    "datum": "2026-12-28"
+    "koers": 132.63,
+    "datum": "2026-12-29"
   }
 }
